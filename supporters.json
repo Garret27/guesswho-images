@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "tiers": [
+    {
+      "name": "Supporter",
+      "color": "#7FD7FF"
+    },
+    {
+      "name": "Gold",
+      "color": "#FFD54A"
+    },
+    {
+      "name": "Legend",
+      "color": "rainbow"
+    }
+  ],
+  "publicThemes": [],
+  "supporters": []
+}
