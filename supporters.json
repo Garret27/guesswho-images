@@ -15,5 +15,11 @@
     }
   ],
   "publicThemes": [],
-  "supporters": []
+  "supporters": [
+    {
+      "name": "Garret2727",
+      "tier": 1,
+      "wall": true
+    }
+  ]
 }
