@@ -37,6 +37,7 @@
     {
       "name": "Oxmo",
       "tier": 1,
+      "role": "tester",
       "wall": true
     }
   ]
